@@ -1,0 +1,422 @@
+[
+    {
+        "bank_id": 1,
+        "konum": "Merkez Park",
+        "enerji": 105.0,
+        "kullanim_dakikasi": 280
+    },
+    {
+        "bank_id": 2,
+        "konum": "Otogar",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 3,
+        "konum": "Üniversite Kampüsü",
+        "enerji": 171.0,
+        "kullanim_dakikasi": 180
+    },
+    {
+        "bank_id": 4,
+        "konum": "Belediye Önü",
+        "enerji": 190,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 5,
+        "konum": "Hastane Bahçesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 6,
+        "konum": "Sahil Yürüyüş Yolu",
+        "enerji": 99.0,
+        "kullanim_dakikasi": 220
+    },
+    {
+        "bank_id": 7,
+        "konum": "Çarşı Meydanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 8,
+        "konum": "Spor Kompleksi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 9,
+        "konum": "Kütüphane Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 10,
+        "konum": "Metro Çıkışı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 11,
+        "konum": "Otobüs Durağı A",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 12,
+        "konum": "Otobüs Durağı B",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 13,
+        "konum": "Otobüs Durağı C",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 14,
+        "konum": "Park Girişi Kuzey",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 15,
+        "konum": "Park Girişi Güney",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 16,
+        "konum": "Park Girişi Doğu",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 17,
+        "konum": "Park Girişi Batı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 18,
+        "konum": "AVM Ana Kapı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 19,
+        "konum": "AVM Arka Kapı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 20,
+        "konum": "AVM Otopark",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 21,
+        "konum": "Stadyum Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 22,
+        "konum": "Stadyum Yan Yol",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 23,
+        "konum": "Spor Salonu Önü",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 24,
+        "konum": "Yüzme Havuzu",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 25,
+        "konum": "Bisiklet Yolu Başlangıcı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 26,
+        "konum": "Bisiklet Yolu Sonu",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 27,
+        "konum": "Koşu Parkuru 1",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 28,
+        "konum": "Koşu Parkuru 2",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 29,
+        "konum": "Koşu Parkuru 3",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 30,
+        "konum": "Koşu Parkuru 4",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 31,
+        "konum": "Müze Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 32,
+        "konum": "Müze Bahçesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 33,
+        "konum": "Tiyatro Önü",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 34,
+        "konum": "Sinema Sokağı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 35,
+        "konum": "Kültür Merkezi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 36,
+        "konum": "Gençlik Merkezi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 37,
+        "konum": "Sanat Galerisi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 38,
+        "konum": "Şehir Kütüphanesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 39,
+        "konum": "Açık Hava Sergisi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 40,
+        "konum": "Konser Alanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 41,
+        "konum": "Tren Garı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 42,
+        "konum": "Tramvay Durağı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 43,
+        "konum": "Minibüs Son Durak",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 44,
+        "konum": "Taksi Durağı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 45,
+        "konum": "Otopark Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 46,
+        "konum": "Şehir Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 47,
+        "konum": "Şehir Çıkışı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 48,
+        "konum": "Sanayi Bölgesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 49,
+        "konum": "Teknopark",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 50,
+        "konum": "Ar-Ge Merkezi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 51,
+        "konum": "Okul Bahçesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 52,
+        "konum": "Lise Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 53,
+        "konum": "Anaokulu Yanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 54,
+        "konum": "Yurt Bahçesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 55,
+        "konum": "Öğrenci Meydanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 56,
+        "konum": "Kafeterya Önü",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 57,
+        "konum": "Restoran Sokağı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 58,
+        "konum": "Pastane Önü",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 59,
+        "konum": "Fırın Yanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 60,
+        "konum": "Market Girişi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 61,
+        "konum": "Semt Pazarı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 62,
+        "konum": "Balık Pazarı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 63,
+        "konum": "Manav Sokağı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 64,
+        "konum": "Kasap Önü",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 65,
+        "konum": "Bakkal Köşesi",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 66,
+        "konum": "Semt Meydanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 67,
+        "konum": "Mahalle Parkı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 68,
+        "konum": "Çocuk Oyun Alanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    },
+    {
+        "bank_id": 69,
+        "konum": "Açık Spor Alanı",
+        "enerji": 168.5,
+        "kullanim_dakikasi": 230
+    },
+    {
+        "bank_id": 70,
+        "konum": "Toplanma Alanı",
+        "enerji": 0,
+        "kullanim_dakikasi": 0
+    }
+]
